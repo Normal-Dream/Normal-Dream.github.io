@@ -4,7 +4,7 @@
 **Developer:** Normal Dream  
 **App Name:** Timber Crown (`com.timbercrown.game25d`)
 
-Normal Dream ("we", "our", or "us") built **Timber Crown** as a free, ad-supported mobile game. This Privacy Policy explains how information is handled when you play Timber Crown.
+Normal Dream built **Timber Crown** as a free, ad-supported mobile game. This Privacy Policy explains how information is handled when you play Timber Crown.
 
 ## 1. Information We Collect Directly
 We do **not** require account creation, and we do **not** directly collect, store, or transmit personal information to our own servers.
